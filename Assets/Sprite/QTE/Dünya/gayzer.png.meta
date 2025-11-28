@@ -1,0 +1,545 @@
+fileFormatVersion: 2
+guid: 025bc965219079a4c8cbd88f52911662
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2299158788380422498
+    second: Gyazer_0
+  - first:
+      213: 1629766304448281537
+    second: Gyazer_1
+  - first:
+      213: 6701984549650966859
+    second: Gyazer_2
+  - first:
+      213: 240682254138618002
+    second: Gyazer_3
+  - first:
+      213: 7548005597457340227
+    second: Gyazer_4
+  - first:
+      213: 5197905441228999319
+    second: Gyazer_5
+  - first:
+      213: -8127180621443649344
+    second: Gyazer_6
+  - first:
+      213: -7562640860184201244
+    second: Gyazer_7
+  - first:
+      213: 4852651861685660987
+    second: Gyazer_8
+  - first:
+      213: -6306506079316538452
+    second: Gyazer_9
+  - first:
+      213: -4592473962421902246
+    second: Gyazer_10
+  - first:
+      213: 4064561271507066001
+    second: Gyazer_11
+  - first:
+      213: -1970553577406277790
+    second: Gyazer_12
+  - first:
+      213: 6676888581444747259
+    second: Gyazer_13
+  - first:
+      213: -1621093280819584196
+    second: Gyazer_14
+  - first:
+      213: -2736888835435448805
+    second: Gyazer_15
+  - first:
+      213: 7669548189719326304
+    second: Gyazer_16
+  - first:
+      213: -1008757211374304564
+    second: Gyazer_17
+  - first:
+      213: 2371507382183317799
+    second: Gyazer_18
+  - first:
+      213: 991761581832185553
+    second: Gyazer_19
+  - first:
+      213: -2166284908561861052
+    second: Gyazer_20
+  - first:
+      213: -7349631413458252300
+    second: Gyazer_21
+  - first:
+      213: 455855580839739952
+    second: Gyazer_22
+  - first:
+      213: -3256290223551430766
+    second: Gyazer_23
+  - first:
+      213: 5815683996328616257
+    second: Gyazer_24
+  - first:
+      213: -2005898129029914747
+    second: Gyazer_25
+  - first:
+      213: 3741676049306706227
+    second: Gyazer_26
+  - first:
+      213: 5277006746063791576
+    second: Gyazer_27
+  - first:
+      213: 148744892352704349
+    second: Gyazer_28
+  - first:
+      213: -5661509649841645113
+    second: Gyazer_29
+  - first:
+      213: -6944418688316344330
+    second: Gyazer_30
+  - first:
+      213: -4444404581125063536
+    second: Gyazer_31
+  - first:
+      213: -3129710670371792247
+    second: Gyazer_32
+  - first:
+      213: -3074591040820149220
+    second: Gyazer_33
+  - first:
+      213: -4354646797871338543
+    second: Gyazer_34
+  - first:
+      213: -318071173219376717
+    second: Gyazer_35
+  - first:
+      213: -4554218181924772850
+    second: Gyazer_36
+  - first:
+      213: -6401806026953497278
+    second: Gyazer_37
+  - first:
+      213: 3803158143800888017
+    second: Gyazer_38
+  - first:
+      213: -6974480817170343711
+    second: Gyazer_39
+  - first:
+      213: 6093911582849407210
+    second: Gyazer_40
+  - first:
+      213: -4035617487683199583
+    second: Gyazer_41
+  - first:
+      213: -8750261910334840325
+    second: Gyazer_42
+  - first:
+      213: 5853721552228245218
+    second: Gyazer_43
+  - first:
+      213: 9063231947874046232
+    second: Gyazer_44
+  - first:
+      213: -6360023140262388274
+    second: Gyazer_45
+  - first:
+      213: 4195462605514011811
+    second: Gyazer_46
+  - first:
+      213: -2035516738957072174
+    second: Gyazer_47
+  - first:
+      213: -1935745439827671118
+    second: Gyazer_48
+  - first:
+      213: 7178389200374290623
+    second: Gyazer_49
+  - first:
+      213: 7878205098449980736
+    second: Gyazer_50
+  - first:
+      213: 2482693215086218306
+    second: Gyazer_51
+  - first:
+      213: 5172908164500283251
+    second: Gyazer_52
+  - first:
+      213: -6373266851374548451
+    second: Gyazer_53
+  - first:
+      213: -8151372754800344706
+    second: Gyazer_54
+  - first:
+      213: -8090503604984756199
+    second: Gyazer_55
+  - first:
+      213: 320067970866477950
+    second: Gyazer_56
+  - first:
+      213: 8772146248303495626
+    second: Gyazer_57
+  - first:
+      213: 127562758644112461
+    second: Gyazer_58
+  - first:
+      213: 8534013069176710967
+    second: Gyazer_59
+  - first:
+      213: -4811805966070452274
+    second: Gyazer_60
+  - first:
+      213: -982018654961384678
+    second: Gyazer_61
+  - first:
+      213: 4415758691076843973
+    second: Gyazer_62
+  - first:
+      213: 6253974661054420530
+    second: Gyazer_63
+  - first:
+      213: 875365171756145457
+    second: Gyazer_64
+  - first:
+      213: 491500929375817364
+    second: Gyazer_65
+  - first:
+      213: 931733270724489210
+    second: Gyazer_66
+  - first:
+      213: 4011102844414930769
+    second: Gyazer_67
+  - first:
+      213: -8235875109024430114
+    second: Gyazer_68
+  - first:
+      213: -1031991950899628153
+    second: Gyazer_69
+  - first:
+      213: -5533664953137470913
+    second: Gyazer_70
+  - first:
+      213: 706718086695149730
+    second: Gyazer_71
+  - first:
+      213: 1422240224508743134
+    second: Gyazer_72
+  - first:
+      213: -8588130654405291690
+    second: Gyazer_73
+  - first:
+      213: -3112997529436764561
+    second: Gyazer_74
+  - first:
+      213: -4395655793306122413
+    second: Gyazer_75
+  - first:
+      213: 4337133763882276588
+    second: Gyazer_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gyazer_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 680
+        height: 3062
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261f1af8cb048ef10800000000000000
+      internalID: 2299158788380422498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gyazer_1
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 680
+        height: 3062
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb7a8ba1d71e9610800000000000000
+      internalID: 1629766304448281537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gyazer_2
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 0
+        width: 680
+        height: 3062
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b492a14707b320d50800000000000000
+      internalID: 6701984549650966859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gyazer_3
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 0
+        width: 680
+        height: 3062
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2903ca52c33175300800000000000000
+      internalID: 240682254138618002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gyazer_4
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 0
+        width: 680
+        height: 3062
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347da1f8917efb860800000000000000
+      internalID: 7548005597457340227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gyazer_5
+      rect:
+        serializedVersion: 2
+        x: 3400
+        y: 0
+        width: 680
+        height: 3062
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a4688857ba22840800000000000000
+      internalID: 5197905441228999319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gyazer_6
+      rect:
+        serializedVersion: 2
+        x: 4080
+        y: 0
+        width: 680
+        height: 3062
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0b961d844763f80800000000000000
+      internalID: -8127180621443649344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gyazer_7
+      rect:
+        serializedVersion: 2
+        x: 4760
+        y: 0
+        width: 680
+        height: 3062
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7bddcc43a1c0790800000000000000
+      internalID: -7562640860184201244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7957c6538c87abe49a9dd585c1c68e5d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gyazer_0: 2299158788380422498
+      Gyazer_1: 1629766304448281537
+      Gyazer_2: 6701984549650966859
+      Gyazer_3: 240682254138618002
+      Gyazer_4: 7548005597457340227
+      Gyazer_5: 5197905441228999319
+      Gyazer_6: -8127180621443649344
+      Gyazer_7: -7562640860184201244
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
