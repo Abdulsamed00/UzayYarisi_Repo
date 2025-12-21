@@ -170,6 +170,7 @@ GameObject:
   - component: {fileID: 7481867677117005539}
   - component: {fileID: 1424613588768801617}
   - component: {fileID: 3562513269127173089}
+  - component: {fileID: 3109927450676273763}
   m_Layer: 6
   m_Name: P1_Araba_5
   m_TagString: Player
@@ -511,6 +512,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 64be4230e9cf76e4086adc2d26de4652, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &3109927450676273763
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3115641294105527016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f125cd07ecad6ca4c8f90e25151dd9a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  wheels: []
 --- !u!1 &3548394318732676384
 GameObject:
   m_ObjectHideFlags: 0

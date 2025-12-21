@@ -20125,7 +20125,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ccc7815a0101327429e54a163b3c5966, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  gravityScale: -7
+  gravityScale: 1
 --- !u!4 &612545529
 Transform:
   m_ObjectHideFlags: 0
